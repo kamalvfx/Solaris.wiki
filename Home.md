@@ -1,3 +1,4 @@
+## remove property time samples
 ```python
 from pxr import Usd, Sdf
 
